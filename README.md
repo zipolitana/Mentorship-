@@ -2,7 +2,9 @@
 
 **Practical tools for UX and product designers who want a plan, not a pep talk.**
 
-I'm Alex G, Lead Product Designer at Cisco. These are the tools I use with the designers I mentor. They're free to use, copy, and share.
+Hey, I'm Alex G and I mentor designers who want to think more strategically, design with intention, and grow with confidence. Here you'll find tools I've use with dozens of designers I've mentored at platforms like ADPList, CRIEC and even at Cisco where im currently focusing on shaping AI-powered products, bridging strategy with technical execution, and helping teams rethink how we design and build in the AI era.
+
+All tools here are free to use, copy, and share with proper permission and attribution.
 
 ![SWAT Reflection template, four pages](assets/swat-preview.png)
 
@@ -35,10 +37,10 @@ SWAT stands for **S**trengths, **W**eaknesses, **A**spirations, and **T**arget a
 
 ## Work with me
 
-- **Book a mentoring session:** {{BOOKING_URL}}
+- **Book a mentoring session:** https://adplist.org/mentors/alex-gonzalez
 - **Read [The Skip]({{SUBSTACK_URL}}):** field notes on designing AI products, from the inside.
-- **Connect on LinkedIn:** {{LINKEDIN_URL}}
-
+- **Connect on LinkedIn:** https://www.linkedin.com/in/alex-gonzalez-global/
+)
 ## Feedback and requests
 
 Found a typo or have a better prompt? Open a pull request. Want a tool that isn't here yet? [Open an issue](https://github.com/{{GITHUB_USERNAME}}/mentorship/issues) and tell me what you're stuck on.
